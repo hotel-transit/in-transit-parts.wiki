@@ -1,0 +1,4 @@
+Welcome to the in-transit-parts wiki!
+
+
+[[install_sc_instructions]]
